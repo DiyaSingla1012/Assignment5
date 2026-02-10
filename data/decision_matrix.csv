@@ -1,0 +1,6 @@
+Model,Accuracy,F1_Score,Inference_Time,Model_Size,Training_Time
+BERT,0.92,0.91,120,420,8
+RoBERTa,0.94,0.93,150,500,10
+DistilBERT,0.90,0.89,60,250,5
+ALBERT,0.91,0.90,80,200,6
+XLNet,0.93,0.92,180,550,12
